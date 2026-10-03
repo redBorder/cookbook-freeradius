@@ -1,6 +1,11 @@
 cookbook-freeradius CHANGELOG
 ===============
 
+## 0.0.9
+
+  - manegron
+    - [706d2d9] Upload cookbook only if opscode-erchef is active
+
 ## 0.0.8
 
   - jnavarrorb

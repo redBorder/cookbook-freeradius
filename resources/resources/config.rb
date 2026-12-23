@@ -1,7 +1,7 @@
 # Cookbook:: freeradius
 # Resource:: config
 
-actions :config_common, :config_manager, :remove, :register, :deregister
+actions :config_common, :config_manager, :remove
 default_action :config_common
 
 attribute :config_dir, kind_of: String, default: '/etc/raddb'

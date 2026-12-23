@@ -1,6 +1,14 @@
 cookbook-freeradius CHANGELOG
 ===============
 
+## 1.0.0
+
+  - Miguel Negrón
+    - [b256d61] Merge pull request #14 from redBorder/improvement/#27292_remove_consul
+  - manegron
+    - [b256d61] Merge pull request #14 from redBorder/improvement/#27292_remove_consul
+    - [0e58821] Remove consul dependencies
+
 ## 0.0.9
 
   - manegron

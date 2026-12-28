@@ -1,6 +1,13 @@
 cookbook-freeradius CHANGELOG
 ===============
 
+## 1.0.1
+
+  - Miguel Negrón
+    - [66c715d] Merge pull request #15 from redBorder/feature/sbom
+  - manegron
+    - [66c715d] Generate the SBOM and the vulnerability report of each release
+
 ## 1.0.0
 
   - Miguel Negrón

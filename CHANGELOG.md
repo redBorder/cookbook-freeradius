@@ -1,6 +1,13 @@
 cookbook-freeradius CHANGELOG
 ===============
 
+## 1.0.4
+
+  - Miguel Negrón
+    - [6e25710] Merge pull request #21 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [5d4fe96] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 1.0.3
 
   - Miguel Negrón

@@ -1,6 +1,13 @@
 cookbook-freeradius CHANGELOG
 ===============
 
+## 1.0.3
+
+  - Miguel Negrón
+    - [78b9870] Merge pull request #20 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [d5f7698] Update the pinned actions to their Node 24 versions
+
 ## 1.0.2
 
   - Miguel Negrón
